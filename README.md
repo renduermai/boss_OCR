@@ -77,3 +77,8 @@ python test.py
 - 同一画面**换了格式或重新压缩**（png→jpg、微信转运）字节不同，会被当作新图再识别一次。
 - 失败的图片不记入去重表，下次运行会自动重试，错误写入 `IMAGE_FOLDER\识别失败记录.txt`。
 - Excel 单格超过 32767 字符时，完整文字另存为 `图片名.完整文字.txt`。
+
+## 联系方式 / Contact
+
+- 邮箱 / Email：[1124742205@qq.com](mailto:1124742205@qq.com)
+- 个人网站 / Website：[myrenduermai.com](https://myrenduermai.com)
